@@ -1,5 +1,5 @@
 .gameplay-section {
-  background: #503618;
+  background: #0e4fa9;
 
   @include media(desktop) {
   }
@@ -41,5 +41,25 @@
   @include media(desktop) {
     font-size: 20px;
     line-height: 1.2;
+  }
+}
+
+.gameplay-list {
+  display: flex;
+  flex-direction: column;
+  list-style-type: disc;
+  color: #fff;
+  padding-left: 25px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+.gameplay-list-item {
+  @include media(desktop) {
   }
 }

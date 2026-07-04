@@ -5,7 +5,6 @@
 
 .features-section-wrapper {
   padding-top: 50px;
-  padding-bottom: 50px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -13,7 +12,6 @@
 
   @include media(desktop) {
     padding-top: 100px;
-    padding-bottom: 100px;
     max-width: 1440px;
   }
 }
@@ -25,6 +23,21 @@
 
 .features-title {
   @include media(desktop) {
+  }
+}
+
+.features-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.28571;
+  color: #010101;
+  margin-bottom: 20px;
+
+  @include media(desktop) {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 40px;
   }
 }
 
@@ -52,20 +65,6 @@
 
   @include media(desktop) {
     padding: 23px 22px;
-  }
-}
-
-.features-item-title {
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 20px;
-  line-height: 1.5;
-  color: #010101;
-  margin-bottom: 16px;
-
-  @include media(desktop) {
-    font-size: 32px;
-    line-height: 1.3125;
   }
 }
 
